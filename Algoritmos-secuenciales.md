@@ -2,6 +2,9 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/8f2fec67-b2be-46b1-b448-0e37ac0fad8a)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/94523c2b-08d6-4084-a325-0d60303c0582)
+
+
 
 
 
