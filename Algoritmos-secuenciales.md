@@ -1,4 +1,5 @@
 <h1>Operadores lógicos y relacionales</h1>
+
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/8f2fec67-b2be-46b1-b448-0e37ac0fad8a)
 
 
