@@ -4,6 +4,9 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/94523c2b-08d6-4084-a325-0d60303c0582)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/e6868e69-b5a1-4c52-8ff7-bbf612cffd2a)
+
+
 
 
 
