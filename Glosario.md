@@ -9,3 +9,6 @@
 
 <h1>Cadenas</h1>
 <p>Una cadena en UML es una relación entre dos clases. Las cadenas representan la dependencia entre dos clases. Una cadena tiene un nombre, un tipo y dos roles. El nombre de la cadena es único dentro del modelo. El tipo de la cadena especifica el tipo de relación entre las dos clases. Los roles de la cadena representan las dos clases que están involucradas en la relación.</p>
+
+<h1>Modelo</h1>
+<p>Un modelo representa una abstracción visual de un sistema de software. Sirve como una herramienta poderosa para comunicar, analizar y diseñar sistemas complejos, descomponiéndolos en sus elementos esenciales y sus relaciones.</p>
