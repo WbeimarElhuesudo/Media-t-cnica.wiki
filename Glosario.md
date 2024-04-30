@@ -1,4 +1,4 @@
-<h1>UML:</h1>
+<h1>UML</h1>
 <p>El Lenguaje de Modelado Unificado (UML) es un lenguaje de modelado gráfico para especificar, visualizar, construir y documentar el artefactos del sistema de software. Es un lenguaje de propósito general que puede ser usado para modelar una amplia variedad de sistemas, desde sistemas simples hasta sistemas complejos y distribuidos</p>
 
 <h1>Atributos</h1>
