@@ -8,6 +8,9 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/ceb7d15e-88ba-4ede-8ef3-b9e4f021f751)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/2d2b5999-490c-4e56-8f0f-b11c8d5fa627)
+
+
 
 
 
