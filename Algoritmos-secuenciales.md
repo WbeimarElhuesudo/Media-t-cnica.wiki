@@ -10,6 +10,9 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/2d2b5999-490c-4e56-8f0f-b11c8d5fa627)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/dc0b5e40-fafe-4b70-a9a1-c0940e76f7a3)
+
+
 
 
 
