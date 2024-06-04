@@ -12,3 +12,6 @@
 <p>En este ejemplo, el vector temperaturas almacena una colección de valores de tipo float, que representan las temperaturas registradas en cada día. Se pueden agregar, eliminar, insertar y buscar elementos del vector utilizando diversas funciones y métodos. Además, se puede recorrer el vector para procesar cada temperatura individualmente.</p>
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/2e62ce6b-af7c-48ed-aa02-1ffe978a5d14)
+
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/da6f98dc-ff56-4f04-9fa8-c62c4173e180)
+
