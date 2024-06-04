@@ -17,4 +17,6 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/d7c66682-40d0-4786-adb3-942fe6eb2677)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/e8acae6a-23cc-46e3-aed2-cf30fbb85871)
+
 
