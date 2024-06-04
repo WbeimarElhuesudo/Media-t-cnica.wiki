@@ -6,6 +6,7 @@
 <p>Operaciones comunes: Los vectores soportan diversas operaciones comunes, como agregar, eliminar, insertar y buscar elementos.</p>
 <h3>Ejemplo de uso de vectores:</h3>
 <p>Supongamos que queremos crear un programa para almacenar las temperaturas registradas en una ciudad durante un mes. Podemos utilizar un vector para almacenar las temperaturas de cada día:</p>
+
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/41683496-4602-44f2-8b10-a656fd4e70a2)
 
 <p>En este ejemplo, el vector temperaturas almacena una colección de valores de tipo float, que representan las temperaturas registradas en cada día. Se pueden agregar, eliminar, insertar y buscar elementos del vector utilizando diversas funciones y métodos. Además, se puede recorrer el vector para procesar cada temperatura individualmente.</p>
