@@ -21,5 +21,8 @@
 
 ![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/5bb927b5-3199-4f19-b673-30cfef798def)
 
+![image](https://github.com/WbeimarElhuesudo/Media-t-cnica/assets/125398381/ea076a08-c024-4918-bf9a-366b104d2c4f)
+
+
 
 
